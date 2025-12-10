@@ -26,9 +26,6 @@ psutil - Cross-platform system monitoring
 Qt Designer - UI design and layout
 🚀 Quick Start
 
-bash
-# Clone the repository
-git clone https://github.com/yourusername/system-wellness-monitor.git
 
 # Install dependencies
 pip install PyQt6 psutil
